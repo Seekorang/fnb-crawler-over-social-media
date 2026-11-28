@@ -1,0 +1,29 @@
+# Root workspace allowlist: ignore unrelated files in parent workspace
+/*
+!/.gitignore
+!/README.md
+!/zero_day_fnb_sniper/
+
+# Python caches, virtualenvs, and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Secrets & local environment variables (NEVER commit)
+.env
+*.env
+!zero_day_fnb_sniper/.env.example
+
+# Local SQLite databases, runtime crawl caches, and logs
+zero_day_fnb_sniper/data/
+zero_day_fnb_sniper/logs/
+
+# Ignore historical timestamped PDF runs while keeping LATEST sample report & charts
+zero_day_fnb_sniper/output_pdf/ZERO_DAY_FNB_MASTER_REPORT_20*.pdf
+zero_day_fnb_sniper/output_pdf/ZERO_DAY_FNB_LATEST.json
